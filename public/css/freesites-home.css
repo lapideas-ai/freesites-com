@@ -88,6 +88,28 @@ section{padding:60px 0}
 .shift p{max-width:720px;font-size:18px}
 .shift .small{font-size:15px;color:#b7c9df}
 
+/* Specialty cards: five items, three across, last pair centered */
+.more{display:inline-block;margin-top:26px;font-weight:800;font-size:16.5px;text-decoration:none}
+.cards.five .card:nth-child(4),
+.cards.five .card:nth-child(5){grid-column:auto}
+@media (min-width:760px){
+  .cards.five{grid-template-columns:repeat(6,1fr)}
+  .cards.five .card{grid-column:span 2}
+  .cards.five .card:nth-child(4){grid-column:2 / span 2}
+  .cards.five .card:nth-child(5){grid-column:4 / span 2}
+}
+
+/* Why this works */
+.why-grid{display:grid;gap:28px;align-items:center}
+.why-panel{background:var(--navy);color:#e6eefa;border-radius:18px;padding:28px 22px;text-align:center}
+.why-panel p{margin:0;color:#fff;font-weight:800;font-size:clamp(22px,4.2vw,28px);letter-spacing:-.025em;line-height:1.15}
+.why-join{display:block;margin:16px 0;color:var(--orange);font-weight:800;font-size:32px;line-height:1}
+.why .fine{margin-top:4px}
+@media (min-width:760px){
+  .why-grid{grid-template-columns:1.35fr .72fr;gap:56px;align-items:center}
+  .why-panel{padding:40px 28px}
+}
+
 /* FAQ */
 .faq{max-width:780px}
 details{background:var(--white);border:1px solid var(--border);border-radius:12px;margin-bottom:12px}
