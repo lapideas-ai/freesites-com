@@ -19,3 +19,18 @@
   to = "/"
   status = 302
   force = true
+
+# Homepage v8. Exact path only, so /contractors, /funding, /privacy, /terms,
+# /affiliate-disclosure, /build, /pro, /trades and /examples/* are unchanged.
+# force = true so this wins over the Next.js route for "/".
+[[redirects]]
+  from = "/"
+  to = "/home-v8.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/thanks"
+  to = "/thanks.html"
+  status = 200
+  force = true

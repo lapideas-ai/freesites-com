@@ -1,7 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Bundle the v8 HTML into the server output for the static route handlers.
+  outputFileTracingIncludes: {
+    "/": ["./public/home-v8.html"],
+    "/thanks": ["./public/thanks.html"],
+  },
 };
 
 export default nextConfig;
