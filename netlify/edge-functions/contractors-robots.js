@@ -3,6 +3,8 @@
 // onError bypass: a failure here must not take the page down.
 
 export default async (request, context) => {
+  if (request.method !== "GET" && request.method !== "HEAD") return;
+
   const url = new URL(request.url);
   const biz = (url.searchParams.get("biz") || "").trim();
   const site = (url.searchParams.get("site") || "").trim();
@@ -22,6 +24,5 @@ export default async (request, context) => {
 
 export const config = {
   path: ["/contractors", "/contractors-v2.html"],
-  method: ["GET", "HEAD"],
   onError: "bypass",
 };
