@@ -29,7 +29,9 @@
   <link rel="icon" href="images/favicon.ico" sizes="256x256" type="image/x-icon">
   <link rel="preload" href="fonts/inter-var.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="css/freesites-home.css">
+  <link rel="stylesheet" href="css/v9-additions.css">
 <script type="application/ld+json">
+
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -95,10 +97,18 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "What do I get free, and what costs extra?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Free: your Partner, your plan, your first website and the morning note. The free website includes a small “Made with FreeSites” credit. Optional extra: a Smart website for $297/month. It’s a fully functional site that books appointments, texts back missed calls, follows up with new leads, asks for reviews and has an AI receptionist answering 24/7. You always see the price first, and nothing is added without your yes."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Is FreeSites really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Starting with FreeSites is free: your Partner, your plan and your first website cost nothing, and we never ask for a credit card to begin. Later, there may be optional extras, such as a Smart website that books, follows up and texts back for you. You’ll always see what something costs before you decide, and nothing is added without your yes."
+            "text": "Yes. Starting with FreeSites is free: your Partner, your plan and your first website cost nothing, and we never ask for a credit card to begin. Later, there are optional extras, such as a Smart website for $297/month that books, follows up and texts back for you. You’ll always see what something costs before you decide, and nothing is added without your yes."
           }
         },
         {
@@ -114,7 +124,7 @@
           "name": "Does FreeSites offer free websites for contractors and home service businesses?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Contractors and home service pros, such as plumbers, HVAC companies, electricians, roofers, cleaners and landscapers, are our biggest specialty. FreeSites offers a free starter website for home service businesses, plus optional upgrades like a Smart website that books, follows up and texts back. See the details on our contractors page."
+            "text": "Yes. Contractors and home service pros, such as plumbers, HVAC companies, electricians, roofers, cleaners and landscapers, are our biggest specialty. FreeSites offers a free starter website for home service businesses, which includes a small “Made with FreeSites” credit, plus optional upgrades like a Smart website that books, follows up and texts back. See how it works in Free vs. Smart."
           }
         },
         {
@@ -145,6 +155,7 @@
     }
   ]
 }
+
 </script>
 </head>
 <body>
@@ -155,8 +166,9 @@
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#missing-piece">The missing piece</a>
         <a href="#how">How it works</a>
+        <a href="#upgrade">Free vs. Smart</a>
         <a href="#faq">FAQ</a>
-        <a class="for-contractors" href="/contractors">For contractors</a>
+        <a class="for-contractors" href="#specialty">For contractors</a>
       </nav>
       <a class="nav-cta cta" href="#start">Start free</a>
     </div>
@@ -179,6 +191,7 @@
             <li>You see it first</li>
             <li>Nothing goes public without your yes</li>
           </ul>
+          <p class="upgrade-hint">Free to start. When you’re ready, upgrade to a <a href="#upgrade">Smart website</a> that books, follows up and texts back.</p>
         </div>
 
         <div class="signup" id="start">
@@ -272,7 +285,87 @@
           <div class="card"><h3>Communication</h3><p>Missed-call text back, quick replies and reminders, so no customer slips through.</p></div>
           <div class="card"><h3>Automation</h3><p>Booking, follow-up and review requests that run while you’re on the job.</p></div>
         </div>
-        <a class="more" href="/contractors">See free websites for contractors and home service pros →</a>
+        <div class="rotator" id="rotator">
+          <div class="rot-head">
+            <h3>See what your Partner can build</h3>
+            <div class="rot-pills" role="tablist">
+              <button type="button" class="on" data-i="0">HVAC</button>
+              <button type="button" data-i="1">Painting</button>
+              <button type="button" data-i="2">Plumbing</button>
+              <button type="button" data-i="3">Landscaping</button>
+              <button type="button" data-i="4">Electrical</button>
+              <button type="button" data-i="5">Remodeling</button>
+            </div>
+          </div>
+          <div class="rot-frame">
+            <div class="rot-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="rot-stage">
+              <a class="on" href="/examples/hvac/fast-response"><img src="images/ex-hvac.png" alt="Sample website for Ironclad Air &amp; Heat, a made-up HVAC business" width="1440" height="570"></a>
+              <a href="/examples/painting/premium-professional"><img src="images/ex-painting.png" alt="Sample website for Lucent Painting Co., a made-up painting business" width="1440" height="570" loading="lazy"></a>
+              <a href="/examples/plumbing/trusted-local"><img src="images/ex-plumbing.png" alt="Sample website for Bluewater Plumbing &amp; Drain, a made-up plumbing business" width="1440" height="570" loading="lazy"></a>
+              <a href="/examples/landscaping/trusted-local"><img src="images/ex-landscaping.png" alt="Sample website for Willowbrook Outdoor Living, a made-up landscaping business" width="1440" height="570" loading="lazy"></a>
+              <a href="/examples/electrical/premium-professional"><img src="images/ex-electrical.png" alt="Sample website for Voltright Electric, a made-up electrical business" width="1440" height="570" loading="lazy"></a>
+              <a href="/examples/remodeling/premium-professional"><img src="images/ex-remodeling.png" alt="Sample website for Ashford &amp; Hale Renovations, a made-up remodeling business" width="1440" height="570" loading="lazy"></a>
+            </div>
+          </div>
+          <p class="rot-cap"><span id="rot-label">Sample: HVAC website</span> · A made-up business, shown to illustrate a free starter website. <a id="rot-link" href="/examples/hvac/fast-response">View this sample →</a></p>
+        </div>
+        <a class="more" href="#upgrade">See how a Smart website works for contractors →</a>
+      </div>
+    </section>
+
+    <section id="upgrade" class="upgrade">
+      <div class="shell">
+        <span class="kicker">Start free. Upgrade only when you’re ready.</span>
+        <h2 class="section-title">Your first website is free. A fully functional Smart website is there when you want more.</h2>
+        <p class="intro">Most people start free, and that’s a good place to start. When your business is ready to do more of the work for you, a Smart website is a site that books, follows up and texts back, so you don’t have to be at your phone.</p>
+        <div class="tiers">
+          <article class="tier tier-free">
+            <span class="tier-tag">Where everyone starts</span>
+            <h3>Free website</h3>
+            <p class="price"><strong>$0</strong> <span>to start. No credit card.</span></p>
+            <ul class="check">
+              <li>Built by your Partner while you chat</li>
+              <li>Clean, mobile-friendly, ready to show people</li>
+              <li>A contact form so people can reach you</li>
+              <li>You see it first. Nothing goes public without your yes</li>
+              <li>Your Partner’s plan and a morning note, free</li>
+              <li>Includes a small “Made with FreeSites” credit</li>
+            </ul>
+            <a class="btn btn-block cta" href="#start">START MY BUSINESS FREE →</a>
+          </article>
+          <article class="tier tier-smart">
+            <span class="tier-tag">When you’re ready for more</span>
+            <h3>Smart website</h3>
+            <p class="tier-lede">A pro-designed look plus automation and AI that works while you’re on the job.</p>
+            <ul class="check">
+              <li><b>Books appointments</b> for you, day or night</li>
+              <li><b>Texts back missed calls</b> automatically</li>
+              <li><b>Follows up</b> with new leads, so none get forgotten</li>
+              <li><b>Asks happy customers</b> for reviews</li>
+              <li><b>AI receptionist</b> answers calls and texts, 24/7</li>
+              <li>Every lead and conversation in <b>one place</b></li>
+            </ul>
+            <p class="price-note">$297/month · optional · upgrade anytime</p>
+            <a class="btn-ghost" href="#start">Start free first. Upgrade anytime →</a>
+          </article>
+        </div>
+        <p class="associate-note">Helping other business owners? As a <a href="#start">FreeSites Associate</a> you can offer Smart websites to your clients too.</p>
+        <div class="receptionist">
+          <div class="rcp-copy">
+            <h3>Example: a missed call, handled.</h3>
+            <p>You’re up on a roof. A customer calls and can’t reach you. With a Smart website, your AI receptionist answers and texts back, collects the details and offers a time to book, while you keep working.</p>
+            <p class="rcp-demo">Hear it for yourself: <a href="tel:+17163175111">call</a> or <a href="sms:+17163175111">text</a> <a href="tel:+17163175111">(716) 317-5111</a></p>
+          </div>
+          <div class="phone" aria-label="Example text exchange">
+            <div class="ph-top">Example · Tuesday, 11:47 PM</div>
+            <div class="bub in">Hi, my water heater just started leaking. Can someone come tonight?</div>
+            <div class="bub out">Sorry to hear that! I can help. What’s the address? I’ll get a technician looking at your request right away.</div>
+            <div class="bub out">Tomorrow 8:00 AM or 10:30 AM also works if you’d like to book a visit.</div>
+            <div class="ph-foot">Illustration of a Smart website’s text-back. Not a real customer.</div>
+          </div>
+        </div>
+        <p class="fine upgrade-fine">The Smart website is $297/month, billed monthly, and always optional. You’ll see the price before you decide, and nothing is added without your yes. It helps you respond faster, and FreeSites doesn’t promise more customers, rankings or income.</p>
       </div>
     </section>
 
@@ -311,8 +404,12 @@
         <h2 class="section-title">Good questions, straight answers.</h2>
         <div class="faq">
           <details>
+            <summary>What do I get free, and what costs extra?</summary>
+            <p><b>Free:</b> your Partner, your plan, your first website and the morning note. The free website includes a small “Made with FreeSites” credit. <b>Optional extra:</b> a Smart website for $297/month. It’s a fully functional site that books appointments, texts back missed calls, follows up with new leads, asks for reviews and has an AI receptionist answering 24/7. You always see the price first, and nothing is added without your yes.</p>
+          </details>
+          <details>
             <summary>Is FreeSites really free?</summary>
-            <p>Yes. Starting with FreeSites is free: your Partner, your plan and your first website cost nothing, and we never ask for a credit card to begin. Later, there may be optional extras, such as a Smart website that books, follows up and texts back for you. You’ll always see what something costs before you decide, and nothing is added without your yes.</p>
+            <p>Yes. Starting with FreeSites is free: your Partner, your plan and your first website cost nothing, and we never ask for a credit card to begin. Later, there are optional extras, such as a Smart website for $297/month that books, follows up and texts back for you. You’ll always see what something costs before you decide, and nothing is added without your yes.</p>
           </details>
           <details>
             <summary>How do I get a free website for my business?</summary>
@@ -320,7 +417,7 @@
           </details>
           <details>
             <summary>Does FreeSites offer free websites for contractors and home service businesses?</summary>
-            <p>Yes. Contractors and home service pros, such as plumbers, HVAC companies, electricians, roofers, cleaners and landscapers, are our biggest specialty. FreeSites offers a free starter website for home service businesses, plus optional upgrades like a Smart website that books, follows up and texts back. See the details on our <a href="/contractors">contractors page</a>.</p>
+            <p>Yes. Contractors and home service pros, such as plumbers, HVAC companies, electricians, roofers, cleaners and landscapers, are our biggest specialty. FreeSites offers a free starter website for home service businesses, which includes a small “Made with FreeSites” credit, plus optional upgrades like a Smart website that books, follows up and texts back. See how it works in <a href="#upgrade">Free vs. Smart</a>.</p>
           </details>
           <details>
             <summary>Do I need tech skills?</summary>
@@ -363,7 +460,7 @@
         <a href="mailto:admin@freesites.com">Contact</a>
       </div>
       <div class="flinks small">
-        <a href="/contractors">Home service pros</a>
+        <a href="#specialty">Home service pros</a>
       </div>
     </div>
   </footer>
@@ -401,6 +498,25 @@
   })();
   </script>
   <!-- Restored from the live freesites.com homepage (Dec 14): GoHighLevel chat bubble + GHL visit tracking. Same IDs/attributes as live; defer = loads after the page, so it doesn't slow it. -->
+  <script>
+  (function(){
+    var links=[].slice.call(document.querySelectorAll('.rot-stage a'));
+    var pills=[].slice.call(document.querySelectorAll('.rot-pills button'));
+    var labels=[["HVAC","/examples/hvac/fast-response"],["Painting","/examples/painting/premium-professional"],["Plumbing","/examples/plumbing/trusted-local"],["Landscaping","/examples/landscaping/trusted-local"],["Electrical","/examples/electrical/premium-professional"],["Remodeling","/examples/remodeling/premium-professional"]];
+    var i=0,timer=null,reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function show(n){
+      i=n;
+      links.forEach(function(el,k){el.classList.toggle('on',k===n)});
+      pills.forEach(function(el,k){el.classList.toggle('on',k===n)});
+      var label=document.getElementById('rot-label');
+      var link=document.getElementById('rot-link');
+      if(label){label.textContent='Sample: '+labels[n][0]+' website';}
+      if(link){link.href=labels[n][1];}
+    }
+    pills.forEach(function(p){p.addEventListener('click',function(){show(+p.dataset.i);clearInterval(timer);timer=null;});});
+    if(!reduce && links.length){timer=setInterval(function(){show((i+1)%links.length)},5000);}
+  })();
+  </script>
   <script src="https://widgets.leadconnectorhq.com/loader.js" id="ghl-a2p-chat-widget" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6abe96d970d7ac2dd03ef342" defer></script>
   <script src="https://pay.freesites.com/js/external-tracking.js" id="hl-external-tracking" data-tracking-id="tk_d6afa53a20de4fc499b2942ebbcf272a" defer></script>
 </body>
