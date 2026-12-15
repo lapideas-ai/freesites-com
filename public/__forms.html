@@ -8,7 +8,7 @@
 <body>
   <!--
     Deploy-time skeleton for Netlify Forms on the Next.js runtime.
-    Visitors use the form on the homepage. Field names must match that form exactly.
+    Visitors use the forms on the homepage and /contractors. Field names must match those forms exactly.
     Hidden so this file is not a second public sign-up page.
   -->
   <form name="early-access" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field" hidden>
@@ -21,6 +21,27 @@
     <input type="email" name="email">
     <input type="text" name="idea">
     <input type="checkbox" name="email-consent" value="yes">
+  </form>
+  <!--
+    contractor-claim is the /contractors claim form.
+    first name is the visible first-name field (prefilled from ?first=), not a separate hidden input.
+  -->
+  <form name="contractor-claim" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field" hidden>
+    <input type="hidden" name="form-name" value="contractor-claim">
+    <input type="hidden" name="associate">
+    <input type="hidden" name="biz">
+    <input type="hidden" name="site">
+    <input type="hidden" name="trade">
+    <input type="hidden" name="contact-type">
+    <input type="hidden" name="consent-version" value="contractor-claim-2026-12-15-v2">
+    <p>
+      <label>Leave this empty if you’re human: <input type="text" name="bot-field"></label>
+    </p>
+    <input type="text" name="first-name">
+    <input type="text" name="contact">
+    <input type="text" name="business-name">
+    <input type="checkbox" name="email-consent" value="yes">
+    <input type="checkbox" name="sms-consent" value="yes">
   </form>
 </body>
 </html>
