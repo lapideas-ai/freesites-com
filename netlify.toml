@@ -20,14 +20,16 @@
   status = 301
   force = true
 
-# Retired marketing pages. The page files stay in the repo.
-# Fragments are tested on the Deploy Preview; Netlify must keep them in Location.
+# Contractor landing page. Exact path only.
+# force = true so this wins over the old Next.js page at /contractors.
 [[redirects]]
   from = "/contractors"
-  to = "/#specialty"
-  status = 301
+  to = "/contractors-v2.html"
+  status = 200
   force = true
 
+# Retired marketing page. The page file stays in the repo.
+# Fragments are tested on the Deploy Preview; Netlify must keep them in Location.
 [[redirects]]
   from = "/pro"
   to = "/#upgrade"
