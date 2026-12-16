@@ -170,7 +170,7 @@
         <a href="#faq">FAQ</a>
         <a class="for-contractors" href="#specialty">For contractors</a>
       </nav>
-      <a class="nav-cta cta" href="#start">Start free</a>
+      <a class="nav-cta" href="https://start.freesites.com/partner?src=nav">Start free</a>
     </div>
   </header>
 
@@ -482,8 +482,9 @@
       var h=document.querySelector('#start h2'); if(h){h.textContent='Your Partner is ready';}
     }
     /* Next.js on Netlify only records a form when the POST hits a static HTML file.
-       With JavaScript on, post to the hidden detection form, then open the thank-you page.
-       With JavaScript off, the form still posts natively to /thanks.html. */
+       With JavaScript on, post to the hidden detection form, then open the FREE Partner
+       with the name, email and idea. Empty values are left off the link.
+       With JavaScript off, or if that POST fails, the form still posts natively to /thanks.html. */
     if(form && window.fetch){
       var posting=false;
       form.addEventListener('submit', function(ev){
@@ -491,7 +492,19 @@
         ev.preventDefault();
         var body=new URLSearchParams(new FormData(form)).toString();
         fetch('/__forms.html', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:body})
-          .then(function(res){ if(!res.ok) throw new Error('form'); window.location.href='/thanks.html'; })
+          .then(function(res){
+            if(!res.ok) throw new Error('form');
+            var q=[];
+            function add(key, value){
+              var v=String(value==null?'':value).replace(/^\s+|\s+$/g,'');
+              if(v) q.push(key+'='+encodeURIComponent(v));
+            }
+            add('first', form.elements['first-name'].value);
+            add('email', form.elements['email'].value);
+            add('idea', form.elements['idea'].value);
+            q.push('src=home');
+            window.location.href='https://start.freesites.com/partner?'+q.join('&');
+          })
           .catch(function(){ posting=true; form.submit(); });
       });
     }
