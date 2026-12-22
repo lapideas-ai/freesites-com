@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: BASE_URL, lastModified: SITEMAP_UPDATED, changeFrequency: "weekly", priority: 1 },
     { url: `${BASE_URL}/trades`, lastModified: SITEMAP_UPDATED, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${BASE_URL}/cluetips`, lastModified: SITEMAP_UPDATED, changeFrequency: "weekly", priority: 0.8 },
   ];
 
   const tradeRoutes: MetadataRoute.Sitemap = trades

@@ -50,3 +50,9 @@
   to = "/thanks.html"
   status = 200
   force = true
+
+[[redirects]]
+  from = "/cluetips"
+  to = "/cluetips.html"
+  status = 200
+  force = true
