@@ -10,10 +10,13 @@ export function Footer() {
         <p className="text-[12px] font-semibold text-slate-500">Made with ❤️ by FreeSites in the USA</p>
         <SocialIcons variant="light" />
         <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[10px] text-slate-400">
-          <a href="https://freesites.com/privacypolicy" className="hover:text-slate-600">
+          <a href="/submit" className="hover:text-slate-600">
+            Submit a FREE site
+          </a>
+          <a href="/privacy" className="hover:text-slate-600">
             Privacy
           </a>
-          <a href="https://freesites.com/termsofservice" className="hover:text-slate-600">
+          <a href="/terms" className="hover:text-slate-600">
             Terms
           </a>
           <a href="mailto:admin@freesites.com" className="hover:text-slate-600">

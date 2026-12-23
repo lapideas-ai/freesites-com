@@ -1,0 +1,35 @@
+# FreeSites
+
+> FreeSites is a FREE website builder and hub for people starting a Main Street business, with a FREE AI Partner builder at https://start.freesites.com/partner. No sign-up is needed to see a draft.
+
+Base URL: https://freesites.com/
+
+FreeSites.com LLC
+124 Dan Troy Dr., Buffalo, NY 14221
+Email: admin@freesites.com
+
+People can submit a FREE site at https://freesites.com/submit so it can be reviewed and added to the hub.
+
+The FREE website builder offer is priced at 0. Optional paid upgrades may exist later; nothing is added without a yes.
+
+## Start
+
+- [FreeSites home](https://freesites.com/): FREE website builder and hub for Main Street businesses
+- [FREE AI Partner builder](https://start.freesites.com/partner): Build with a FREE AI Partner; no sign-up to see a draft
+- [Submit a FREE site](https://freesites.com/submit): Send a FREE site URL for review so it can be added
+
+## Guides
+
+- [ClueTips](https://freesites.com/cluetips): FREE guide to FREE and paid app alternatives
+- [Home service trades](https://freesites.com/trades): FREE SmartSite paths for trade businesses
+- [Contractors](https://freesites.com/contractors): FREE starter websites for contractors and home service pros
+
+## Policies
+
+- [Privacy Policy](https://freesites.com/privacy): How FreeSites.com LLC handles information
+- [Terms](https://freesites.com/terms): Terms of Service for FreeSites.com LLC
+- [Affiliate Disclosure](https://freesites.com/affiliate-disclosure): How affiliate and referral links work
+
+## Optional
+
+- [Sitemap](https://freesites.com/sitemap.xml): Indexable FreeSites URLs

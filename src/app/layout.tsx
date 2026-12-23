@@ -3,6 +3,14 @@ import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import { SmartOperatorMount } from "@/components/smart-operator-mount";
+import { JsonLd } from "@/components/json-ld";
+import {
+  SITE_SUMMARY,
+  graphJsonLd,
+  organizationJsonLd,
+  softwareApplicationJsonLd,
+  websiteJsonLd,
+} from "@/lib/seo";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -14,23 +22,13 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-// Site-wide default — the effective metadata for any page that doesn't set
-// its own (currently: everything except the homepage and the six built
-// /trades/[slug] pages, each of which overrides title/description/canonical
-// via its own page-level metadata). `title.template` reinforces the
-// FreeSites brand on every page that DOES set its own title, without each
-// page needing to repeat "| FreeSites" itself. No `alternates.canonical` or
-// `openGraph.url` set here deliberately — either would be inherited by every
-// page that doesn't override it, incorrectly self-referencing that page as
-// the homepage; canonical is only ever set at the page level.
 export const metadata: Metadata = {
   metadataBase: new URL("https://freesites.com"),
   title: {
-    default: "FreeSites — Free SmartSites & 24/7 SmartReply for Home Service Businesses",
+    default: "FreeSites — FREE website builder and hub for Main Street businesses",
     template: "%s | FreeSites",
   },
-  description:
-    "FreeSites.com gives home service businesses a FREE SmartSite built to compete for local search, plus SmartReply Voice + SMS so you never miss a customer call — 24/7.",
+  description: SITE_SUMMARY,
   openGraph: {
     siteName: "FreeSites",
     type: "website",
@@ -38,20 +36,9 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
   },
-};
-
-// Minimal, accurate Organization entity — establishes FreeSites.com as the
-// official FreeSites site/product for search engines without overreaching
-// into unverifiable claims (no logo/sameAs — no suitable image asset exists
-// yet in this repo to reference honestly).
-const ORGANIZATION_JSON_LD = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  name: "FreeSites",
-  alternateName: "FreeSites.com",
-  url: "https://freesites.com",
-  description:
-    "FreeSites builds FREE SmartSites and 24/7 SmartReply Voice + SMS response for home service businesses.",
+  other: {
+    "llms-txt": "https://freesites.com/llms.txt",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -60,6 +47,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
+      <head>
+        <link rel="describedby" href="https://freesites.com/llms.txt" />
+      </head>
       <body className="min-h-full flex flex-col">
         {children}
         <SmartOperatorMount />
@@ -76,9 +66,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           data-tracking-id="tk_d6afa53a20de4fc499b2942ebbcf272a"
           strategy="afterInteractive"
         />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION_JSON_LD) }}
+        <JsonLd
+          data={graphJsonLd([
+            organizationJsonLd(),
+            websiteJsonLd(),
+            softwareApplicationJsonLd(),
+          ])}
         />
       </body>
     </html>

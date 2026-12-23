@@ -1,19 +1,40 @@
 import type { MetadataRoute } from "next";
 
-// Disallows only genuinely internal/non-customer-facing routes — the
-// wizard funnel (no ranking value, mid-flow form steps) and the reviewer
-// tooling under /compare, /preview, /review, /smartsite-preview (explicitly
-// "not part of the permanent app... not linked from anywhere customer-
-// facing" per their own page comments). Everything else, including all
-// /trades pages, stays crawlable — the six built trade pages are exactly
-// what this SEO pass exists to make indexable.
+const DISALLOW = ["/build/", "/compare", "/preview/", "/review/", "/smartsite-preview"];
+
+const AI_AGENTS = [
+  "GPTBot",
+  "ChatGPT-User",
+  "OAI-SearchBot",
+  "ClaudeBot",
+  "Claude-User",
+  "anthropic-ai",
+  "PerplexityBot",
+  "Google-Extended",
+  "GoogleOther",
+  "Applebot-Extended",
+  "Bytespider",
+  "CCBot",
+  "meta-externalagent",
+  "Amazonbot",
+  "cohere-ai",
+];
+
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: {
-      userAgent: "*",
-      allow: "/",
-      disallow: ["/build/", "/compare", "/preview/", "/review/", "/smartsite-preview"],
-    },
+    rules: [
+      {
+        userAgent: "*",
+        allow: "/",
+        disallow: DISALLOW,
+      },
+      ...AI_AGENTS.map((userAgent) => ({
+        userAgent,
+        allow: "/",
+        disallow: DISALLOW,
+      })),
+    ],
     sitemap: "https://freesites.com/sitemap.xml",
+    host: "https://freesites.com",
   };
 }
