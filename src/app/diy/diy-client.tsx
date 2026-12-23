@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 
 const starterPrompt = `Build a professional website for my business that looks like it was custom-designed by a top agency rather than generated from a template. Before building it, understand/research my business, customers, competitors and industry. Determine the primary action I want visitors to take. Create the positioning, copy, visual direction, navigation and mobile experience around that goal. My business is: [BUSINESS / WEBSITE / DESCRIPTION].`;
 
@@ -25,8 +26,9 @@ export default function DiyClient() {
     <main className="funnel-page">
       <div className="funnel-shell">
         <header className="funnel-nav">
-          <a className="funnel-wordmark" href="/"><span>Free</span>Sites</a>
-          <a href="/start">Choose another path</a>
+          <Link className="funnel-wordmark" href="/"><span>Free</span>Sites</Link>
+          <Link href="/submit">Submit a FREE site</Link>
+          <Link href="/start">Choose another path</Link>
         </header>
 
         <section className="funnel-hero">
@@ -90,7 +92,7 @@ export default function DiyClient() {
         </section>
 
         <footer className="funnel-footer">
-          Third-party tools have their own terms, pricing and limitations. <a href="/affiliate-disclosure">Affiliate Disclosure</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a>
+          Third-party tools have their own terms, pricing and limitations. <a href="/submit">Submit a FREE site</a> · <a href="/affiliate-disclosure">Affiliate Disclosure</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a>
         </footer>
       </div>
     </main>

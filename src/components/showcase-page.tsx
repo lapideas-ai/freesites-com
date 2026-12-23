@@ -17,9 +17,14 @@ export function ShowcasePage({ tradeSlug, business }: { tradeSlug: string; busin
   return (
     <main className="min-h-screen bg-[#f8fafc] px-4 py-8 sm:px-6 sm:py-12">
       <div className="mx-auto max-w-2xl">
-        <Link href="/" className="text-xs font-bold uppercase tracking-wide text-[#ea6c0a]">
-          FreeSites
-        </Link>
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <Link href="/" className="text-xs font-bold uppercase tracking-wide text-[#ea6c0a]">
+            FreeSites
+          </Link>
+          <Link href="/submit" className="text-xs font-bold text-[#1a6bbf]">
+            Submit a FREE site
+          </Link>
+        </div>
         <h1 className="mt-3 text-3xl font-black leading-tight tracking-tight text-[#1a2f4a] sm:text-4xl">
           3 Website Ideas for Your Business
         </h1>

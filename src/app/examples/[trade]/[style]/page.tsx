@@ -50,6 +50,9 @@ export default function PublicExamplePage() {
         <Link href="/#examples" className="text-[13px] font-bold text-[#1a2f4a]">
           ← Back to FreeSites
         </Link>
+        <Link href="/submit" className="text-[13px] font-bold text-[#1a6bbf]">
+          Submit a FREE site
+        </Link>
         <span className="text-[13px] font-bold text-slate-500">
           {trade.name} · {STYLE_NAMES[params.style]} <span className="text-slate-300">·</span>{" "}
           {isLive ? "Live SmartSite Example" : "Showcase Example"}

@@ -48,6 +48,13 @@ export function ExampleFooter({ business }: { business: BusinessData }) {
           >
             FreeSites
           </a>
+          {" · "}
+          <a
+            href="https://freesites.com/submit"
+            className="font-bold underline decoration-dotted underline-offset-2 hover:opacity-80"
+          >
+            Submit a FREE site
+          </a>
         </span>
       </div>
     </footer>

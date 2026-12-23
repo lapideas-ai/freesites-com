@@ -5,6 +5,8 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/": ["./public/home-v8.html"],
     "/thanks": ["./public/thanks.html"],
+    "/cluetips": ["./public/cluetips.html"],
+    "/free-resources": ["./public/free-resources.html"],
   },
 };
 

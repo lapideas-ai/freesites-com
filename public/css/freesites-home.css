@@ -39,6 +39,10 @@ p{margin:0 0 1em}
 @media (max-width:599px){.nav-links a.for-contractors{display:none}}
 .nav-cta{margin-left:auto;background:var(--orange);color:var(--navy);text-decoration:none;font-weight:800;font-size:14px;padding:10px 16px;border-radius:10px;white-space:nowrap}
 .nav-cta:hover{background:var(--orange-h);color:#0f1f33}
+.nav-submit{color:#d6e4f5;text-decoration:none;font-weight:700;font-size:13px;white-space:nowrap;margin-left:auto}
+.nav-submit:hover{color:#fff}
+.nav-submit + .nav-cta{margin-left:10px}
+@media (min-width:760px){.nav-submit{display:none}}
 
 /* Hero */
 .hero{background:linear-gradient(135deg,#1e3a5f 0%,#243d6b 55%,#1e4a7a 100%);color:#e6eefa;padding:44px 0 56px}

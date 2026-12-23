@@ -43,6 +43,13 @@ export function Footer({ business, tier }: { business: BusinessData; tier: Tier 
             >
               FreeSites
             </a>
+            {" · "}
+            <a
+              href="https://freesites.com/submit"
+              className="not-italic underline decoration-dotted underline-offset-2 opacity-90 hover:opacity-100"
+            >
+              Submit a FREE site
+            </a>
           </span>
         )}
       </div>

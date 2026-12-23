@@ -74,7 +74,7 @@ export default async function TradePage({ params }: { params: Promise<{ slug: st
             Every {trade.name} SmartSite Is Built to Get You Found
           </h1>
           <p className="mx-auto mt-3 max-w-xl text-[14px] leading-relaxed text-slate-600">
-            A FREE {trade.name} SmartSite built to compete for local search, plus SmartReply Voice + SMS so you
+            FreeSites offers a FREE {trade.name} SmartSite built to compete for local search, plus SmartReply Voice + SMS so you
             never miss a customer call — {trade.description.toLowerCase()}.
           </p>
 

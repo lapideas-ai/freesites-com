@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import "../funnel.css";
 
 export const metadata: Metadata = {
   title: "Choose Your FREE Website Path — FreeSites",
-  description: "Choose how you want to start: build it yourself free or have FreeSites take a shot free.",
+  description: "Choose how you want to start: build it yourself FREE or have FreeSites take a shot FREE.",
+  alternates: { canonical: "https://freesites.com/start" },
 };
 
 export default function StartPage() {
@@ -11,8 +13,9 @@ export default function StartPage() {
     <main className="funnel-page">
       <div className="funnel-shell">
         <header className="funnel-nav">
-          <a className="funnel-wordmark" href="/"><span>Free</span>Sites</a>
-          <a href="/">Back to FreeSites</a>
+          <Link className="funnel-wordmark" href="/"><span>Free</span>Sites</Link>
+          <Link href="/submit">Submit a FREE site</Link>
+          <Link href="/">Back to FreeSites</Link>
         </header>
 
         <section className="funnel-hero">
@@ -48,7 +51,7 @@ export default function StartPage() {
         </section>
 
         <footer className="funnel-footer">
-          No credit card. No obligation. <a href="/affiliate-disclosure">Affiliate Disclosure</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a>
+          No credit card. No obligation. <a href="/submit">Submit a FREE site</a> · <a href="/affiliate-disclosure">Affiliate Disclosure</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a>
         </footer>
       </div>
     </main>

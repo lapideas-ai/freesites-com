@@ -65,7 +65,7 @@ export async function POST(request: Request) {
     });
 
     const raw = await response.text();
-    let data: any = null;
+    let data: { contact?: { email?: unknown; locationId?: unknown; id?: unknown } } | null = null;
     try { data = raw ? JSON.parse(raw) : null; } catch { /* diagnostic below */ }
 
     if (!response.ok) {

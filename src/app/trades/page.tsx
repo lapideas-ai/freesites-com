@@ -27,7 +27,7 @@ export default function TradesPage() {
           Choose Your Trade
         </h1>
         <p className="mt-1.5 max-w-lg text-[13px] leading-relaxed text-slate-600">
-          FreeSites builds a dedicated SmartSite for your industry. Several trades are live today — every other
+          FreeSites builds a FREE SmartSite for your trade. Several trades are live today. Every other
           trade is built in the order contractors request it. Select yours to help us decide what&apos;s next.
         </p>
 

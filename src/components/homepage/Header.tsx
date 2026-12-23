@@ -89,8 +89,17 @@ export function Header({ showContact = false }: { showContact?: boolean } = {}) 
           <a href="#founder" className="rounded-md px-3 py-1.5 text-[13px] font-medium text-slate-600 transition-colors hover:bg-slate-50 hover:text-[#1a2f4a]">
             Why FreeSites
           </a>
+          <Link href="/submit" className="rounded-md px-3 py-1.5 text-[13px] font-medium text-slate-600 transition-colors hover:bg-slate-50 hover:text-[#1a2f4a]">
+            Submit a FREE site
+          </Link>
         </nav>
         <div className="flex items-center gap-3">
+          <Link
+            href="/submit"
+            className="rounded-md px-2 py-1.5 text-[12px] font-semibold text-[#1a2f4a] md:hidden"
+          >
+            Submit a FREE site
+          </Link>
           {showContact && <HeaderContactLink />}
           <button
             onClick={() => router.push(claimCtaHref())}
