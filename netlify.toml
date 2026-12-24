@@ -46,6 +46,12 @@
   force = true
 
 [[redirects]]
+  from = "/partners"
+  to = "/partners.html"
+  status = 200
+  force = true
+
+[[redirects]]
   from = "/thanks"
   to = "/thanks.html"
   status = 200

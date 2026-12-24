@@ -27,11 +27,14 @@
        The sign-up form is then replaced by a button, and every "Start my business free" button points there.
        Leave it empty for early-access sign-up. -->
   <meta name="partner-launch-url" content="">
-  <link rel="icon" href="images/favicon.ico" sizes="256x256" type="image/x-icon">
+  <link rel="canonical" href="https://freesites.com/">
+  <link rel="describedby" href="https://freesites.com/llms.txt">
+  <link rel="icon" href="/images/favicon.ico" sizes="256x256" type="image/x-icon">
+  <link rel="preload" href="/fonts/inter-var.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="fonts/inter-var.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="css/freesites-home.css">
-  <link rel="stylesheet" href="css/v9-additions.css">
-  <link rel="stylesheet" href="css/free-resources.css">
+  <link rel="stylesheet" href="/css/freesites-home.css">
+  <link rel="stylesheet" href="/css/v9-additions.css">
+  <link rel="stylesheet" href="/css/free-resources.css">
 <script type="application/ld+json">
 
 {
@@ -147,7 +150,7 @@
           "name": "How do I get a free website for my business?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Join the early-access list and tell your Partner, in plain words, what you do or what you want to start. Your Partner builds your first website while you chat, and you see it first. Nothing goes public without your yes. You don’t need a credit card or any tech skills to start."
+            "text": "Paste a site you like, or describe your business in the box at the top, and your FREE AI team builds a draft. Your Partner builds your first website while you chat, and you see it first. Nothing goes public without your yes. You don’t need a credit card or any tech skills to start."
           }
         },
         {
@@ -188,6 +191,23 @@
 }
 
 </script>
+<style>
+.u-h1{font-size:clamp(34px,4.2vw,56px);line-height:1.06}.u-price{color:#f97316}.u-team{color:#f97316}
+.u-roster{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+.u-roster div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:10px 12px;display:grid;grid-template-columns:32px 1fr;column-gap:10px;align-items:center}
+.u-roster i{grid-row:1/3;font-style:normal;width:32px;height:32px;border-radius:8px;background:#5ba3e0;color:#0f1f3a;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px}
+.u-roster div:first-child i{background:#f97316;color:#fff}
+.u-roster b{font-size:14px}.u-roster span{font-size:12.5px;color:#bcd0ee}
+.u-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.u-chip{border:1.5px solid #cbd6e6;border-radius:20px;padding:6px 12px;font-size:13px;font-weight:600;color:#1e3a5f;text-decoration:none}
+.u-help{position:fixed;right:18px;bottom:18px;z-index:61;background:#1e3a5f;color:#fff;border-radius:99px;padding:10px 14px;font-weight:700;font-size:13px;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.u-built{font-weight:800;margin-top:10px}
+.u-err{background:#fee2e2;color:#991b1b;border-radius:8px;padding:8px 10px;font-weight:700;font-size:14px}
+.u-note{background:#eef6ff;color:#1e3a5f;border-radius:8px;padding:8px 10px;font-weight:700;font-size:14px}
+@media (min-width:760px){.hero .shell{align-items:start}.hero .shell>.hero-copy{grid-column:1;grid-row:1}.hero .shell>.u-card{grid-column:2;grid-row:1/span 2;align-self:center}.hero .shell>.u-roster{grid-column:1;grid-row:2;margin-top:0}}
+@media(max-width:640px){.u-roster{grid-template-columns:1fr}.u-help{display:none}}
+@media(max-width:759px){.nav-submit{display:none}.nav-partners-m{display:inline-block!important;margin-left:auto;color:#d6e4f5;text-decoration:none;font-weight:700;font-size:13px;white-space:nowrap}.nav-partners-m + .nav-cta{margin-left:10px}}
+.nav-partners-m{display:none}
+</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -200,10 +220,12 @@
         <a href="#upgrade">Free vs. Smart</a>
         <a href="#faq">FAQ</a>
         <a class="for-contractors" href="#specialty">For contractors</a>
+        <a href="/partners">For partners</a>
         <a href="/submit">Submit a FREE site</a>
       </nav>
       <a class="nav-submit" href="/submit">Submit a FREE site</a>
-      <a class="nav-cta" href="https://start.freesites.com/partner?src=nav">Start FREE</a>
+      <a class="nav-partners-m" href="/partners">For partners</a>
+      <a class="nav-cta" href="/#start">Start FREE</a>
     </div>
   </header>
 
@@ -213,54 +235,42 @@
     <section class="hero" id="top">
       <div class="shell">
         <div class="hero-copy">
-          <span class="pill">START YOUR BUSINESS FOR FREE</span>
-          <h1>You bring the genius.</h1>
-          <p class="second">FreeSites is a FREE website builder and hub for people starting a Main Street business. Your FREE Partner builds the business: your first websites, and more, 24/7.</p>
-          <p class="sub">Start from an idea, or bring the business you already have.</p>
-          <p class="morning">Every morning, your Partner tells you the next best step. No tech skills needed.</p>
+          <span class="pill">YOUR FREE AI TEAM · NO CREDIT CARD</span>
+          <h1 class="u-h1">Your website used to cost about <span class="u-price">$5,000</span>. Now your <span class="u-team">FREE AI team</span> builds it for FREE.</h1>
+          <p class="second">Paste a site you like, or describe your business. In seconds you see your draft, then tell your FREE AI team what to change, in plain words.</p>
+          <p class="sub">Grok Bot AI runs FreeSites behind the scenes, so your first website is FREE.</p>
           <ul class="ticks" aria-label="Highlights">
             <li>FREE to start</li>
             <li>No tech skills</li>
             <li>You see it first</li>
             <li>Nothing goes public without your yes</li>
           </ul>
-          <p class="upgrade-hint">FREE to start. When you’re ready, upgrade to a <a href="#upgrade">Smart website</a> that books, follows up and texts back.</p>
+
         </div>
 
-        <div class="signup" id="start">
-          <h2>Get early access</h2>
-          <p class="lede">Your Partner is getting ready. Join the list and we’ll email you the moment it’s your turn.</p>
-          <form id="signup-form" name="early-access" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
-            <input type="hidden" name="form-name" value="early-access">
-            <input type="hidden" name="associate" id="associate" value="">
-            <p class="honeypot"><label>Leave this empty if you’re human: <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <div class="signup u-card" id="start">
+          <h2>See your site in seconds</h2>
+          <p class="lede">No sign-up to look. Your draft stays private.</p>
+          <div id="u-msg"></div>
+          <form method="post" action="https://start.freesites.com/partner/start" id="u-start-form">
+            <input type="hidden" name="anon" value="1"><input type="hidden" name="src" value="home">
             <div class="field">
-              <label for="first-name">First name</label>
-              <input id="first-name" name="first-name" type="text" autocomplete="given-name" required>
+              <label for="i">A site you like, or your business idea</label>
+              <input id="i" name="idea_text" type="text" maxlength="200" required autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="Paste a site or describe your business">
             </div>
-            <div class="field">
-              <label for="email">Email</label>
-              <input id="email" name="email" type="email" autocomplete="email" required>
-            </div>
-            <div class="field">
-              <label for="idea">What would you like to start? <span class="opt">(optional)</span></label>
-              <input id="idea" name="idea" type="text" maxlength="200" autocomplete="off">
-            </div>
-            <label class="consent" for="email-consent">
-              <input id="email-consent" name="email-consent" type="checkbox" value="yes" required>
-              <span>Yes, FreeSites.com LLC may email me about my early access and occasional tips on starting my business. Every email has an unsubscribe link and our mailing address, and I can opt out at any time. See the <a href="/privacy">Privacy Policy</a>.</span>
-            </label>
-            <button class="btn btn-block" type="submit">START MY BUSINESS FREE →</button>
-            <p class="fine">No credit card. No password. We only use your details to set up your early access and email you about it.</p>
+            <button class="btn btn-block" type="submit">BUILD MY DRAFT →</button>
+            <div class="u-chips"><a class="u-chip" href="https://start.freesites.com/demo">Try the demo: Lonnie’s HVAC site</a><a class="u-chip" href="https://start.freesites.com/demo?idea=1">Try: dog walking in Austin</a></div>
+            <p class="fine">FREE. We only ask for your first name and email when you save it. Nothing goes public without your yes.</p>
           </form>
-          <div class="partner-link" id="partner-link">
-            <p class="lede">Your Partner is ready for you.</p>
-            <a class="btn btn-block cta" href="#start">START MY BUSINESS FREE →</a>
-          </div>
         </div>
+
+          <div class="u-roster" aria-label="Your FREE AI team">
+            <div><i>P</i><b>Partner</b><span>Builds your draft and makes your changes</span></div>
+            <div><i>CS</i><b>Chief of Staff</b><span>Helps after you save</span></div>
+            <div><i>CTO</i><b>CTO</b><span>Checks your draft and suggests fixes</span></div>
+            <div><i>CEO</i><b>CEO</b><span>Helps after you save</span></div>
       </div>
     </section>
-
 
     <!-- FREE Resources preview. Inserted after the hero; later homepage sections are unchanged. -->
     <section class="res-teaser fs" id="free-resources"><div class="shell wrap">
@@ -322,11 +332,11 @@
     <section class="white" id="how">
       <div class="shell">
         <span class="kicker">How it works</span>
-        <h2 class="section-title">Three simple steps to your free website. Plain words all the way.</h2>
+        <h2 class="section-title">Three simple steps to your FREE website. Plain words all the way.</h2>
         <div class="cards three">
           <div class="card"><div class="num" aria-hidden="true">1</div><h3>Tell your Partner your idea</h3><p>Say what you want to start, or what you already do, in your own plain words. “I’m not sure yet” is a fine answer.</p></div>
           <div class="card"><div class="num" aria-hidden="true">2</div><h3>Get a simple plan and your first website</h3><p>Your Partner writes a one-page plan and builds your first website while you chat. You see it first, and you decide what goes public.</p></div>
-          <div class="card"><div class="num" aria-hidden="true">3</div><h3>Take your first free step</h3><p>Your Partner’s first idea: add your new website to your email signature, so everyone you email can see it. Then a morning note tells you the next best step, every day.</p></div>
+          <div class="card"><div class="num" aria-hidden="true">3</div><h3>Take your first FREE step</h3><p>Your Partner’s first idea: add your new website to your email signature, so everyone you email can see it. Then a morning note tells you the next best step, every day.</p></div>
         </div>
       </div>
     </section>
@@ -335,9 +345,9 @@
     <section id="what">
       <div class="shell">
         <span class="kicker">What your Partner does</span>
-        <h2 class="section-title">It builds your free websites, plans your week and keeps you moving. You stay in charge.</h2>
+        <h2 class="section-title">It builds your FREE websites, plans your week and keeps you moving. You stay in charge.</h2>
         <div class="cards four">
-          <div class="card"><h3>Builds your free websites</h3><p>Your first website, then more as your business grows. Written and laid out for you, free.</p></div>
+          <div class="card"><h3>Builds your FREE websites</h3><p>Your first website, then more as your business grows. Written and laid out for you, FREE.</p></div>
           <div class="card"><h3>Plans a 7-day test</h3><p>A small, simple experiment to find out whether people want what you offer, before you spend anything.</p></div>
           <div class="card"><h3>Sends a morning note</h3><p>Each morning: what got done, the one next best step, and anything waiting on your yes.</p></div>
           <div class="card"><h3>Asks before it goes public</h3><p>Nothing is published, posted or sent in your name without your yes. You’re always the one in charge.</p></div>
@@ -349,10 +359,10 @@
     <section class="white" id="specialty">
       <div class="shell">
         <span class="kicker">Our biggest specialty</span>
-        <h2 class="section-title">Free websites for contractors and home service businesses.</h2>
-        <p class="intro">Free websites for plumbing, HVAC, electrical, roofing, cleaning, landscaping and more. If you run a home service business, or want to start one, your Partner knows the playbook from first website to fully automated follow-up.</p>
+        <h2 class="section-title">FREE websites for contractors and home service businesses.</h2>
+        <p class="intro">FREE websites for plumbing, HVAC, electrical, roofing, cleaning, landscaping and more. If you run a home service business, or want to start one, your Partner knows the playbook from first website to fully automated follow-up.</p>
         <div class="cards five">
-          <div class="card"><h3>Websites</h3><p>A free, fast, mobile-friendly website that shows your services, your area and how to reach you.</p></div>
+          <div class="card"><h3>Websites</h3><p>A FREE, fast, mobile-friendly website that shows your services, your area and how to reach you.</p></div>
           <div class="card"><h3>Lead generation</h3><p>Helps you get found by local customers who are already looking for your service.</p></div>
           <div class="card"><h3>Marketing</h3><p>Simple, steady posts, reviews and offers that keep your name in front of neighbors.</p></div>
           <div class="card"><h3>Communication</h3><p>Missed-call text back, quick replies and reminders, so no customer slips through.</p></div>
@@ -373,15 +383,15 @@
           <div class="rot-frame">
             <div class="rot-bar" aria-hidden="true"><i></i><i></i><i></i></div>
             <div class="rot-stage">
-              <a class="on" href="/examples/hvac/fast-response"><img src="images/ex-hvac.png" alt="Sample website for Ironclad Air &amp; Heat, a made-up HVAC business" width="1440" height="570"></a>
-              <a href="/examples/painting/premium-professional"><img src="images/ex-painting.png" alt="Sample website for Lucent Painting Co., a made-up painting business" width="1440" height="570" loading="lazy"></a>
-              <a href="/examples/plumbing/trusted-local"><img src="images/ex-plumbing.png" alt="Sample website for Bluewater Plumbing &amp; Drain, a made-up plumbing business" width="1440" height="570" loading="lazy"></a>
-              <a href="/examples/landscaping/trusted-local"><img src="images/ex-landscaping.png" alt="Sample website for Willowbrook Outdoor Living, a made-up landscaping business" width="1440" height="570" loading="lazy"></a>
-              <a href="/examples/electrical/premium-professional"><img src="images/ex-electrical.png" alt="Sample website for Voltright Electric, a made-up electrical business" width="1440" height="570" loading="lazy"></a>
-              <a href="/examples/remodeling/premium-professional"><img src="images/ex-remodeling.png" alt="Sample website for Ashford &amp; Hale Renovations, a made-up remodeling business" width="1440" height="570" loading="lazy"></a>
+              <a class="on" href="/examples/hvac/fast-response"><img src="/images/ex-hvac.png" alt="Sample website for Ironclad Air &amp; Heat, a made-up HVAC business" width="1440" height="570"></a>
+              <a href="/examples/painting/premium-professional"><img src="/images/ex-painting.png" alt="Sample website for Lucent Painting Co., a made-up painting business" width="1440" height="570" loading="lazy"></a>
+              <a href="/examples/plumbing/trusted-local"><img src="/images/ex-plumbing.png" alt="Sample website for Bluewater Plumbing &amp; Drain, a made-up plumbing business" width="1440" height="570" loading="lazy"></a>
+              <a href="/examples/landscaping/trusted-local"><img src="/images/ex-landscaping.png" alt="Sample website for Willowbrook Outdoor Living, a made-up landscaping business" width="1440" height="570" loading="lazy"></a>
+              <a href="/examples/electrical/premium-professional"><img src="/images/ex-electrical.png" alt="Sample website for Voltright Electric, a made-up electrical business" width="1440" height="570" loading="lazy"></a>
+              <a href="/examples/remodeling/premium-professional"><img src="/images/ex-remodeling.png" alt="Sample website for Ashford &amp; Hale Renovations, a made-up remodeling business" width="1440" height="570" loading="lazy"></a>
             </div>
           </div>
-          <p class="rot-cap"><span id="rot-label">Sample: HVAC website</span> · A made-up business, shown to illustrate a free starter website. <a id="rot-link" href="/examples/hvac/fast-response">View this sample →</a></p>
+          <p class="rot-cap"><span id="rot-label">Sample: HVAC website</span> · A made-up business, shown to illustrate a FREE starter website. <a id="rot-link" href="/examples/hvac/fast-response">View this sample →</a></p>
         </div>
         <a class="more" href="#upgrade">See how a Smart website works for contractors →</a>
       </div>
@@ -389,23 +399,23 @@
 
     <section id="upgrade" class="upgrade">
       <div class="shell">
-        <span class="kicker">Start free. Upgrade only when you’re ready.</span>
-        <h2 class="section-title">Your first website is free. A fully functional Smart website is there when you want more.</h2>
-        <p class="intro">Most people start free, and that’s a good place to start. When your business is ready to do more of the work for you, a Smart website is a site that books, follows up and texts back, so you don’t have to be at your phone.</p>
+        <span class="kicker">Start FREE. Upgrade only when you’re ready.</span>
+        <h2 class="section-title">Your first website is FREE. A fully functional Smart website is there when you want more.</h2>
+        <p class="intro">Most people start FREE, and that’s a good place to start. When your business is ready to do more of the work for you, a Smart website is a site that books, follows up and texts back, so you don’t have to be at your phone.</p>
         <div class="tiers">
           <article class="tier tier-free">
             <span class="tier-tag">Where everyone starts</span>
-            <h3>Free website</h3>
+            <h3>FREE website</h3>
             <p class="price"><strong>$0</strong> <span>to start. No credit card.</span></p>
             <ul class="check">
               <li>Built by your Partner while you chat</li>
               <li>Clean, mobile-friendly, ready to show people</li>
               <li>A contact form so people can reach you</li>
               <li>You see it first. Nothing goes public without your yes</li>
-              <li>Your Partner’s plan and a morning note, free</li>
+              <li>Your Partner’s plan and a morning note, FREE</li>
               <li>Includes a small “Made with FreeSites” credit</li>
             </ul>
-            <a class="btn btn-block cta" href="#start">START MY BUSINESS FREE →</a>
+            <a class="btn btn-block cta" href="/#start">START MY BUSINESS FREE →</a>
           </article>
           <article class="tier tier-smart">
             <span class="tier-tag">When you’re ready for more</span>
@@ -420,10 +430,10 @@
               <li>Every lead and conversation in <b>one place</b></li>
             </ul>
             <p class="price-note">$297/month · optional · upgrade anytime</p>
-            <a class="btn-ghost" href="#start">Start free first. Upgrade anytime →</a>
+            <a class="btn-ghost" href="/#start">Start FREE first. Upgrade anytime →</a>
           </article>
         </div>
-        <p class="associate-note">Helping other business owners? As a <a href="#start">FreeSites Associate</a> you can offer Smart websites to your clients too.</p>
+        <p class="associate-note">Helping other business owners? As a <a href="/#start">FreeSites Associate</a> you can offer Smart websites to your clients too.</p>
         <div class="receptionist">
           <div class="rcp-copy">
             <h3>Example: a missed call, handled.</h3>
@@ -445,10 +455,10 @@
     <!-- 5. $5,000 -->
     <section class="shift" id="free">
       <div class="shell">
-        <span class="kicker">Why it’s free</span>
-        <h2>Websites used to cost about <em>$5,000.</em><br>AI made them free.</h2>
-        <p>Not long ago, a professionally built website meant designers, developers and a big bill. Now AI does the heavy lifting. That’s why FreeSites can give you your first websites for free.</p>
-        <p>It’s also why FreeSites itself is run by AI. Grok Bot AI runs the business behind the scenes, so we can keep things free for beginners.</p>
+        <span class="kicker">Why it’s FREE</span>
+        <h2>Websites used to cost about <em>$5,000.</em><br>AI made them FREE.</h2>
+        <p>Not long ago, a professionally built website meant designers, developers and a big bill. Now AI does the heavy lifting. That’s why FreeSites can give you your first websites for FREE.</p>
+        <p>It’s also why FreeSites itself is run by AI. Grok Bot AI runs the business behind the scenes, so we can keep things FREE for beginners.</p>
         <p class="small">Prices varied. “About $5,000” is what a professionally built website often cost before AI.</p>
       </div>
     </section>
@@ -477,20 +487,20 @@
         <h2 class="section-title">Good questions, straight answers.</h2>
         <div class="faq">
           <details>
-            <summary>What do I get free, and what costs extra?</summary>
-            <p><b>Free:</b> your Partner, your plan, your first website and the morning note. The free website includes a small “Made with FreeSites” credit. <b>Optional extra:</b> a Smart website for $297/month. It’s a fully functional site that books appointments, texts back missed calls, follows up with new leads, asks for reviews and has an AI receptionist answering 24/7. You always see the price first, and nothing is added without your yes.</p>
+            <summary>What do I get FREE, and what costs extra?</summary>
+            <p><b>FREE:</b> your Partner, your plan, your first website and the morning note. The FREE website includes a small “Made with FreeSites” credit. <b>Optional extra:</b> a Smart website for $297/month. It’s a fully functional site that books appointments, texts back missed calls, follows up with new leads, asks for reviews and has an AI receptionist answering 24/7. You always see the price first, and nothing is added without your yes.</p>
           </details>
           <details>
-            <summary>Is FreeSites really free?</summary>
-            <p>Yes. Starting with FreeSites is free: your Partner, your plan and your first website cost nothing, and we never ask for a credit card to begin. Later, there are optional extras, such as a Smart website for $297/month that books, follows up and texts back for you. You’ll always see what something costs before you decide, and nothing is added without your yes.</p>
+            <summary>Is FreeSites really FREE?</summary>
+            <p>Yes. Starting with FreeSites is FREE: your Partner, your plan and your first website cost nothing, and we never ask for a credit card to begin. Later, there are optional extras, such as a Smart website for $297/month that books, follows up and texts back for you. You’ll always see what something costs before you decide, and nothing is added without your yes.</p>
           </details>
           <details>
-            <summary>How do I get a free website for my business?</summary>
-            <p>Join the early-access list and tell your Partner, in plain words, what you do or what you want to start. Your Partner builds your first website while you chat, and you see it first. Nothing goes public without your yes. You don’t need a credit card or any tech skills to start.</p>
+            <summary>How do I get a FREE website for my business?</summary>
+            <p>Paste a site you like, or describe your business in the box at the top, and your FREE AI team builds a draft. Your Partner builds your first website while you chat, and you see it first. Nothing goes public without your yes. You don’t need a credit card or any tech skills to start.</p>
           </details>
           <details>
-            <summary>Does FreeSites offer free websites for contractors and home service businesses?</summary>
-            <p>Yes. Contractors and home service pros, such as plumbers, HVAC companies, electricians, roofers, cleaners and landscapers, are our biggest specialty. FreeSites offers a free starter website for home service businesses, which includes a small “Made with FreeSites” credit, plus optional upgrades like a Smart website that books, follows up and texts back. See how it works in <a href="#upgrade">Free vs. Smart</a>.</p>
+            <summary>Does FreeSites offer FREE websites for contractors and home service businesses?</summary>
+            <p>Yes. Contractors and home service pros, such as plumbers, HVAC companies, electricians, roofers, cleaners and landscapers, are our biggest specialty. FreeSites offers a FREE starter website for home service businesses, which includes a small “Made with FreeSites” credit, plus optional upgrades like a Smart website that books, follows up and texts back. See how it works in <a href="#upgrade">Free vs. Smart</a>.</p>
           </details>
           <details>
             <summary>Do I need tech skills?</summary>
@@ -512,8 +522,8 @@
     <section class="final">
       <div class="shell">
         <h2>Meet the missing piece.</h2>
-        <p>You bring the genius. Your FREE Partner builds the business, your first websites, and more. It’s free to start, and there’s nothing to install.</p>
-        <a class="btn cta" href="#start">START MY BUSINESS FREE →</a>
+        <p>You bring the genius. Your FREE Partner builds the business, your first websites, and more. It’s FREE to start, and there’s nothing to install.</p>
+        <a class="btn cta" href="/#start">START MY BUSINESS FREE →</a>
         <p class="fine">No credit card. Nothing goes public without your yes.</p>
       </div>
     </section>
@@ -534,6 +544,7 @@
         <a href="/cluetips">ClueTips: FREE app alternatives</a>
         <a href="mailto:admin@freesites.com">Contact</a>
       </div>
+      <p class="u-built">Built With ❤️ by FreeSites</p>
       <div class="flinks small">
         <a href="#specialty">Home service pros</a>
       </div>
@@ -605,7 +616,34 @@
     if(!reduce && links.length){timer=setInterval(function(){show((i+1)%links.length)},5000);}
   })();
   </script>
-  <script src="https://widgets.leadconnectorhq.com/loader.js" id="ghl-a2p-chat-widget" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6abe96d970d7ac2dd03ef342" defer></script>
-  <script src="https://pay.freesites.com/js/external-tracking.js" id="hl-external-tracking" data-tracking-id="tk_d6afa53a20de4fc499b2942ebbcf272a" defer></script>
+  <a class="u-help" href="mailto:admin@freesites.com" title="Questions? Email us">✉ <span>Questions? Email us</span></a>
+  <script>
+  (function(){
+    var q = new URLSearchParams(window.location.search);
+    var box = document.getElementById('u-msg');
+    if (box) {
+      var err = q.get('err'), note = q.get('note'), from = q.get('from');
+      if (err) {
+        var p = document.createElement('p'); p.className = 'u-err'; p.setAttribute('role', 'alert'); p.textContent = err; box.appendChild(p);
+      } else if (note) {
+        var p = document.createElement('p'); p.className = 'u-note'; p.textContent = note; box.appendChild(p);
+      } else if (from === 'start') {
+        var p = document.createElement('p'); p.className = 'u-note'; p.textContent = 'start.freesites.com now brings you here. Paste a site or describe your business below.'; box.appendChild(p);
+      }
+    }
+    var form = document.getElementById('u-start-form');
+    if (form) {
+      var src = q.get('src');
+      if (src) {
+        var sIn = form.querySelector('input[name="src"]');
+        if (sIn) sIn.value = src.slice(0, 60);
+      }
+      var ref = q.get('ref');
+      if (ref) {
+        var rIn = document.createElement('input'); rIn.type = 'hidden'; rIn.name = 'ref'; rIn.value = ref.slice(0, 60); form.appendChild(rIn);
+      }
+    }
+  })();
+  </script>
 </body>
 </html>
