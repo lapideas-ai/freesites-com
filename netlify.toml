@@ -141,6 +141,60 @@
   status = 200
   force = true
 
+[[redirects]]
+  from = "/start-a-landscaping-business"
+  to = "/start-a-landscaping-business.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/start-a-pet-sitting-business"
+  to = "/start-a-pet-sitting-business.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/start-a-car-detailing-business"
+  to = "/start-a-car-detailing-business.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/start-a-house-painting-business"
+  to = "/start-a-house-painting-business.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/start-a-notary-business"
+  to = "/start-a-notary-business.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/start-a-tutoring-business"
+  to = "/start-a-tutoring-business.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/start-a-photography-business"
+  to = "/start-a-photography-business.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/start-a-professional-organizing-business"
+  to = "/start-a-professional-organizing-business.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/start-a-gift-basket-business"
+  to = "/start-a-gift-basket-business.html"
+  status = 200
+  force = true
+
 [[headers]]
   for = "/llms.txt"
   [headers.values]

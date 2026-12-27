@@ -19,6 +19,15 @@ const nextConfig: NextConfig = {
     "/start-a-hair-salon-business": ["./public/start-a-hair-salon-business.html"],
     "/start-a-trucking-business": ["./public/start-a-trucking-business.html"],
     "/start-a-construction-business": ["./public/start-a-construction-business.html"],
+    "/start-a-landscaping-business": ["./public/start-a-landscaping-business.html"],
+    "/start-a-pet-sitting-business": ["./public/start-a-pet-sitting-business.html"],
+    "/start-a-car-detailing-business": ["./public/start-a-car-detailing-business.html"],
+    "/start-a-house-painting-business": ["./public/start-a-house-painting-business.html"],
+    "/start-a-notary-business": ["./public/start-a-notary-business.html"],
+    "/start-a-tutoring-business": ["./public/start-a-tutoring-business.html"],
+    "/start-a-photography-business": ["./public/start-a-photography-business.html"],
+    "/start-a-professional-organizing-business": ["./public/start-a-professional-organizing-business.html"],
+    "/start-a-gift-basket-business": ["./public/start-a-gift-basket-business.html"],
   },
 };
 
