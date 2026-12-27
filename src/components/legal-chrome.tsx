@@ -49,6 +49,7 @@ export function LegalChrome({ children }: { children: ReactNode }) {
           <Link href="/privacy">Privacy Policy</Link>
           <Link href="/terms">Terms</Link>
           <Link href="/affiliate-disclosure">Affiliate Disclosure</Link>
+          <Link href="/start-a-business">Start a Business</Link>
           <Link href="/cluetips">ClueTips</Link>
           <a href="mailto:admin@freesites.com">Contact</a>
         </div>

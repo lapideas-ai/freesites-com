@@ -81,6 +81,24 @@
   status = 200
   force = true
 
+[[redirects]]
+  from = "/start-a-business"
+  to = "/start-a-business.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/start-a-main-street-services-business"
+  to = "/start-a-main-street-services-business.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/start-a-cleaning-business"
+  to = "/start-a-cleaning-business.html"
+  status = 200
+  force = true
+
 [[headers]]
   for = "/llms.txt"
   [headers.values]
