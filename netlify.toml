@@ -99,6 +99,48 @@
   status = 200
   force = true
 
+[[redirects]]
+  from = "/start-a-food-truck-business"
+  to = "/start-a-food-truck-business.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/start-a-coffee-shop-business"
+  to = "/start-a-coffee-shop-business.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/start-a-clothing-business"
+  to = "/start-a-clothing-business.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/start-a-daycare-business"
+  to = "/start-a-daycare-business.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/start-a-hair-salon-business"
+  to = "/start-a-hair-salon-business.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/start-a-trucking-business"
+  to = "/start-a-trucking-business.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/start-a-construction-business"
+  to = "/start-a-construction-business.html"
+  status = 200
+  force = true
+
 [[headers]]
   for = "/llms.txt"
   [headers.values]

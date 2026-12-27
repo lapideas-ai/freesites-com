@@ -12,6 +12,13 @@ const nextConfig: NextConfig = {
     "/start-a-business": ["./public/start-a-business.html"],
     "/start-a-main-street-services-business": ["./public/start-a-main-street-services-business.html"],
     "/start-a-cleaning-business": ["./public/start-a-cleaning-business.html"],
+    "/start-a-food-truck-business": ["./public/start-a-food-truck-business.html"],
+    "/start-a-coffee-shop-business": ["./public/start-a-coffee-shop-business.html"],
+    "/start-a-clothing-business": ["./public/start-a-clothing-business.html"],
+    "/start-a-daycare-business": ["./public/start-a-daycare-business.html"],
+    "/start-a-hair-salon-business": ["./public/start-a-hair-salon-business.html"],
+    "/start-a-trucking-business": ["./public/start-a-trucking-business.html"],
+    "/start-a-construction-business": ["./public/start-a-construction-business.html"],
   },
 };
 
