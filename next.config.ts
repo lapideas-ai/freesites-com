@@ -9,6 +9,9 @@ const nextConfig: NextConfig = {
     "/free-resources": ["./public/free-resources.html"],
     "/free-investing-resources": ["./public/free-investing-resources.html"],
     "/free-dividend-income-calculator": ["./public/free-dividend-income-calculator.html"],
+    "/start-a-business": ["./public/start-a-business.html"],
+    "/start-a-main-street-services-business": ["./public/start-a-main-street-services-business.html"],
+    "/start-a-cleaning-business": ["./public/start-a-cleaning-business.html"],
   },
 };
 
