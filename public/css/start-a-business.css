@@ -12,10 +12,18 @@ a.sab-card:hover{border-color:var(--orange)}
 .sab-card.featured .sab-num{color:#9a4a06}
 .sab-soon{display:inline-block;align-self:flex-start;background:#eef3f9;color:var(--navy);border-radius:999px;padding:5px 10px;font-size:13px;font-weight:700}
 .sab-card .sab-open{font-weight:800;color:var(--blue);text-decoration:none}
+.sab-search{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0 0}
+.sab-search label{font-weight:700;color:var(--navy)}
+.sab-search input{flex:1 1 260px;min-width:0;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:#fff}
+.sab-search .sab-count{font-size:14px;color:var(--gray)}
 .sab-dir{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
 .sab-dir article{background:#fff;border:1px solid var(--border);border-radius:14px;padding:16px}
+.sab-dir article[hidden]{display:none}
 .sab-dir h3{margin:0 0 6px;font-size:1.05rem}
-.sab-dir p{margin:0;font-size:.93rem;color:var(--text)}
+.sab-dir ul{margin:0;padding-left:18px}
+.sab-dir li{margin:0 0 3px;font-size:.93rem;color:var(--text)}
+.sab-empty{display:none;margin:12px 0 0;color:var(--gray)}
+.sab-empty.on{display:block}
 .sab-plan,.sab-cost,.sab-tools,.sab-site,.sab-next{background:#fff;border:1px solid var(--border);border-radius:16px;padding:22px}
 .sab-plan dl{margin:0;display:grid;gap:12px}
 .sab-plan dt{font-weight:800;color:var(--navy)}
