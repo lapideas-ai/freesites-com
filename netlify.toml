@@ -69,6 +69,18 @@
   status = 200
   force = true
 
+[[redirects]]
+  from = "/free-investing-resources"
+  to = "/free-investing-resources.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/free-dividend-income-calculator"
+  to = "/free-dividend-income-calculator.html"
+  status = 200
+  force = true
+
 [[headers]]
   for = "/llms.txt"
   [headers.values]

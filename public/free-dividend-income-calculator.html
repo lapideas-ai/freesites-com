@@ -1,0 +1,236 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FREE Dividend Income Calculator: DRIP, Contributions and Taxes | FreeSites</title><meta name="description" content="FREE Dividend Income Calculator. See yearly dividend income, portfolio value and yield on cost with reinvested dividends (DRIP), monthly contributions and taxes. Results show instantly, no email needed.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://freesites.com/free-dividend-income-calculator">
+<link rel="describedby" href="https://freesites.com/llms.txt"><link rel="icon" href="/favicon.ico" sizes="256x256" type="image/x-icon">
+<link rel="preload" href="/fonts/inter-var.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/css/freesites-home.css"><link rel="stylesheet" href="/css/v9-additions.css"><link rel="stylesheet" href="/css/free-resources.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://freesites.com/#organization", "name": "FreeSites", "url": "https://freesites.com/", "parentOrganization": {"@type": "Organization", "name": "FreeSites.com LLC", "url": "https://freesites.com/", "address": {"@type": "PostalAddress", "streetAddress": "124 Dan Troy Dr.", "addressLocality": "Buffalo", "addressRegion": "NY", "postalCode": "14221", "addressCountry": "US"}}, "email": "admin@freesites.com"}, {"@type": "WebSite", "@id": "https://freesites.com/#website", "name": "FreeSites", "url": "https://freesites.com/", "publisher": {"@id": "https://freesites.com/#organization"}, "inLanguage": "en-US"}, {"@type": "WebApplication", "@id": "https://freesites.com/free-dividend-income-calculator#app", "name": "FREE Dividend Income Calculator", "url": "https://freesites.com/free-dividend-income-calculator", "applicationCategory": "FinanceApplication", "operatingSystem": "Any (web browser)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "FREE Dividend Income Calculator. See yearly dividend income, portfolio value and yield on cost with reinvested dividends (DRIP), monthly contributions and taxes. Results show instantly, no email needed.", "publisher": {"@id": "https://freesites.com/#organization"}, "inLanguage": "en-US"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://freesites.com/"}, {"@type": "ListItem", "position": 2, "name": "FREE Investing Resources", "item": "https://freesites.com/free-investing-resources"}, {"@type": "ListItem", "position": 3, "name": "FREE Dividend Income Calculator", "item": "https://freesites.com/free-dividend-income-calculator"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the Dividend Income Calculator FREE?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is FREE to use, and your results show instantly with no email."}}, {"@type": "Question", "name": "What is DRIP?", "acceptedAnswer": {"@type": "Answer", "text": "DRIP means dividend reinvestment plan. With DRIP on, each dividend after tax buys more shares. With DRIP off, the dividend is paid to you as cash."}}, {"@type": "Question", "name": "What is yield on cost?", "acceptedAnswer": {"@type": "Answer", "text": "Yield on cost is the year's dividends before tax divided by the total amount you put in."}}, {"@type": "Question", "name": "Are the results a prediction?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every number is an illustration based on the inputs you choose. Real dividends can be cut, and prices can fall. This calculator is educational only, not investment advice."}}]}]}</script>
+<style>.shell.wrap{} .nav .shell{display:flex;align-items:center;gap:20px;min-height:64px}</style>
+<style>
+.dc{padding:26px 0 10px}
+.dc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px;margin:8px 0 18px}
+.dc-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:20px}
+.dc-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dc label{display:block;font-size:14px;font-weight:600;color:var(--navy);margin-bottom:4px}
+.dc .hint{font-weight:400;color:var(--gray);font-size:12px}
+.dc input[type=number],.dc select,.dc input[type=email],.dc input[type=text]{width:100%;box-sizing:border-box;padding:11px 12px;border:1px solid var(--border);border-radius:10px;font:inherit;font-size:16px;background:#fff}
+.dc .switch{display:flex;align-items:center;gap:10px;margin-top:14px;font-weight:600;color:var(--navy)}
+.dc .switch input{width:20px;height:20px}
+.dc .actions{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.dc .btn.ghost{background:#fff;color:var(--blue);border:2px solid var(--blue);box-shadow:none}
+.dc .results{background:#e8f4ff;border-radius:14px;padding:18px}
+.dc .results .lbl{font-size:13px;color:var(--gray)}
+.dc .big{font-size:34px;font-weight:800;color:var(--navy);line-height:1.15}
+.dc .kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.dc .kpi{background:#fff;border-radius:10px;padding:10px 12px}.dc .kpi b{display:block;font-size:19px;color:var(--navy)}.dc .kpi span{font-size:12px;color:var(--gray)}
+.dc .legend{font-size:12px;color:var(--gray);margin-top:8px}.dc .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 4px 0 10px}
+.dc svg.chart{width:100%;height:auto;background:#fff;border-radius:10px;margin-top:12px}
+.dc .optin{margin-top:14px;background:#fff;border:1px dashed var(--blue);border-radius:12px;padding:14px}
+.dc .optin .row{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}.dc .optin .row input[type=email]{flex:1 1 200px;width:auto}
+.dc .consent{font-size:12.5px;color:var(--gray);margin-top:8px}
+.dc .consent label{display:flex;gap:8px;align-items:flex-start;font-weight:400;font-size:12.5px;color:var(--gray)}
+.dc .consent input{margin-top:2px;width:16px;height:16px;flex:none}
+.dc .fine{font-size:12.5px;color:var(--gray);margin:6px 0 0}
+.dc .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.dc .tablewrap{overflow-x:auto;margin-top:14px}
+.dc table{width:100%;border-collapse:collapse;font-size:14px;background:#fff;border-radius:10px;overflow:hidden}
+.dc th{background:var(--navy);color:#fff;text-align:right;padding:8px;white-space:nowrap}body .dc td{padding:7px 8px;border-top:1px solid var(--border);text-align:right;white-space:nowrap}
+.dc th:first-child,.dc td:first-child{text-align:left}
+.dc details.how,.dc details{background:#fff;border:1px solid var(--border);border-radius:12px;padding:12px 16px;margin:10px 0}.dc details summary{font-weight:700;color:var(--navy);cursor:pointer}
+.dc .affbox{background:#fff;border:1px solid var(--border);border-radius:12px;padding:12px 16px;margin:10px 0;font-size:14px}
+.dc .disc{background:#fff;border-left:5px solid var(--orange);border-radius:10px;padding:14px 18px;font-size:14px;margin:18px 0}
+.dc .err{color:#b91c1c;font-size:13px;margin-top:8px}
+.dc .crumb{font-size:14px;margin:0 0 8px}
+@media (max-width:760px){.dc-grid{grid-template-columns:1fr}.dc .big{font-size:30px}}
+@media (max-width:400px){.dc-2{grid-template-columns:1fr 1fr;gap:8px}}
+</style></head><body class="free-resources-page"><header class="nav"><div class="shell wrap">
+<a class="wordmark" href="/" aria-label="FreeSites home"><span>Free</span>Sites</a>
+<nav class="nav-links" aria-label="Main navigation"><a href="/">Home</a><a href="/free-resources">FREE Resources</a><a href="/free-investing-resources">FREE Investing Resources</a><a href="/free-dividend-income-calculator" aria-current="page">FREE Dividend Calculator</a><a href="/submit">Submit a FREE site</a></nav>
+<a class="nav-cta" href="https://start.freesites.com/partner?src=nav">Start FREE</a>
+</div></header>
+
+<main id="main" class="dc"><div class="shell wrap">
+<p class="crumb"><a href="/free-resources">FREE Resources</a> › <a href="/free-investing-resources">FREE Investing Resources</a> › FREE Dividend Income Calculator</p>
+<section class="fm-hero" style="border-radius:16px;margin-bottom:20px"><div class="shell wrap">
+<span class="pill" style="display:inline-block;background:rgba(91,163,224,.16);border:1px solid rgba(91,163,224,.5);color:#cfe6fb;font-weight:700;font-size:12.5px;letter-spacing:.09em;border-radius:999px;padding:8px 14px;margin-bottom:18px">FREE INVESTING TOOLS · MADE BY FREESITES</span>
+<h1>FREE Dividend Income Calculator</h1>
+<p class="fm-sub">See your dividend income year by year</p>
+<p class="answer-first"><b>In short:</b> Enter an amount invested, a monthly contribution, dividend yield, dividend growth, share price growth, years, tax rate and whether dividends are reinvested (DRIP). The calculator shows dividend income for each year, a chart, portfolio value and yield on cost. Results show instantly. No email needed.</p>
+</div></section>
+
+<div class="dc-grid">
+ <form class="dc-card" id="calcForm" onsubmit="return false" novalidate>
+  <div class="dc-2">
+   <div><label for="start">Amount invested ($)</label><input id="start" type="number" inputmode="decimal" min="0" step="100" value="10000"></div>
+   <div><label for="monthly">Monthly contribution ($)</label><input id="monthly" type="number" inputmode="decimal" min="0" step="50" value="200"></div>
+   <div><label for="yield">Starting dividend yield (%)</label><input id="yield" type="number" inputmode="decimal" min="0" step="0.1" value="3"></div>
+   <div><label for="dg">Yearly dividend growth (%)</label><input id="dg" type="number" inputmode="decimal" step="0.1" value="6"></div>
+   <div><label for="pg">Yearly share price growth (%) <span class="hint">can be negative</span></label><input id="pg" type="number" inputmode="decimal" step="0.1" value="4"></div>
+   <div><label for="years">Years <span class="hint">1 to 50</span></label><input id="years" type="number" inputmode="numeric" min="1" max="50" step="1" value="20"></div>
+   <div><label for="tax">Dividend tax rate (%)</label><input id="tax" type="number" inputmode="decimal" min="0" max="100" step="1" value="15"></div>
+   <div><label for="freq">Dividend payments</label><select id="freq"><option value="4" selected>Quarterly</option><option value="12">Monthly</option><option value="1">Yearly</option></select></div>
+  </div>
+  <label class="switch"><input id="drip" type="checkbox" checked> Reinvest dividends (DRIP)</label>
+  <div class="actions"><button class="btn" type="button" id="go">Calculate</button><button class="btn ghost" type="button" id="reset">Reset</button></div>
+  <div class="err" id="err" role="alert"></div>
+ </form>
+
+ <div class="dc-card">
+  <div class="results" aria-live="polite">
+   <div class="lbl" id="headlineLbl">Dividend income in year 20, after tax</div>
+   <div class="big" id="headline">$0</div>
+   <div class="kpis">
+    <div class="kpi"><b id="kValue">$0</b><span>Portfolio value at end</span></div>
+    <div class="kpi"><b id="kDiv">$0</b><span>Total dividends received, after tax</span></div>
+    <div class="kpi"><b id="kIn">$0</b><span>Total you put in</span></div>
+    <div class="kpi"><b id="kYoc">0%</b><span>Yield on cost, final year (before tax)</span></div>
+    <div class="kpi"><b id="kCash">$0</b><span>Dividends paid to you as cash</span></div>
+    <div class="kpi"><b id="kMonth">$0</b><span>Average monthly income, final year</span></div>
+   </div>
+   <svg class="chart" id="chart" viewBox="0 0 600 240" role="img" aria-label="Dividend income and portfolio value by year"></svg>
+   <div class="legend"><i style="background:#1a6bbf"></i>Yearly dividend income (after tax)<i style="background:#f97316"></i>Portfolio value (right scale)</div>
+  </div>
+  <div class="optin">
+   <b style="color:var(--navy)">Optional: join the weekly FREE investing tools email</b>
+   <form name="free-investing-signup" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+   <input type="hidden" name="form-name" value="free-investing-signup">
+   <input type="hidden" name="source" value="free-dividend-income-calculator">
+   <p class="hp"><label>Leave this empty if you're human: <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+   <div class="row"><input id="optEmail" name="email" type="email" autocomplete="email" required placeholder="you@example.com" aria-label="Email"><button class="btn" type="submit">Email me the weekly tips</button></div>
+   <div class="consent"><label for="fi-consent-calc"><input id="fi-consent-calc" name="email-consent" type="checkbox" value="yes" required><span>Yes, FreeSites.com LLC may email me the weekly FREE investing tools email. Every email has an unsubscribe link and our mailing address, and I can opt out any time. See the <a href="/privacy">Privacy Policy</a>.</span></label></div>
+   <p class="fine">Optional. Your results are never held back. Unsubscribe anytime. FreeSites.com LLC, 124 Dan Troy Dr., Buffalo, NY 14221.</p>
+   </form>
+  </div>
+ </div>
+</div>
+
+<div class="tablewrap"><table id="tbl"><thead><tr><th>Year</th><th>You put in (total)</th><th>Dividends before tax</th><th>Dividends after tax</th><th>Yield on cost</th><th>Portfolio value</th></tr></thead><tbody></tbody></table></div>
+
+<details class="how"><summary>How this calculator works</summary>
+<p>The calculator follows your shares month by month. Your starting amount buys shares at a starting price of $100 (the price itself doesn't change the result). Each month, your monthly contribution buys more shares at that month's price. Dividends are paid quarterly by default, based on the shares you hold and the current dividend per share. Tax is taken from each dividend. With DRIP on, the after-tax dividend buys more shares; with DRIP off, it is paid to you as cash. Share prices change smoothly through the year, and the dividend per share grows once a year. Yield on cost is the year's dividends before tax divided by the total you put in.</p>
+<p>Every number is an illustration based on the inputs you choose, not a prediction. Real dividends can be cut, and prices can fall.</p></details>
+
+<section aria-labelledby="dc-faq"><h2 id="dc-faq">Questions</h2>
+<details><summary>Is the Dividend Income Calculator FREE?</summary><p>Yes. It is FREE to use, and your results show instantly with no email.</p></details>
+<details><summary>What is DRIP?</summary><p>DRIP means dividend reinvestment plan. With DRIP on, each dividend after tax buys more shares. With DRIP off, the dividend is paid to you as cash.</p></details>
+<details><summary>What is yield on cost?</summary><p>Yield on cost is the year&#x27;s dividends before tax divided by the total amount you put in.</p></details>
+<details><summary>Are the results a prediction?</summary><p>No. Every number is an illustration based on the inputs you choose. Real dividends can be cut, and prices can fall. This calculator is educational only, not investment advice.</p></details>
+</section>
+
+<div class="affbox"><b>Compare FREE and paid investing tools.</b> See paid investing sites next to FREE alternatives on our <a href="/free-investing-resources">FREE Investing Resources</a> page.</div>
+
+<div class="disc"><b>Educational only, not investment advice.</b> FreeSites is not a registered investment adviser or broker-dealer. This calculator is for general education and is not a recommendation to buy, sell or hold any security. Past performance does not predict future results. Tax rules vary; consider talking with a qualified financial or tax professional.</div>
+</div></main>
+
+<footer class="site fm-foot"><div class="wrap">
+<div class="fm-foot-grid">
+<div><b>FreeSites</b><p>FREE Investing Resources. A FreeSites.com LLC site.<br>FreeSites.com LLC, 124 Dan Troy Dr., Buffalo, NY 14221</p>
+<p>Built With ❤️ by <a href="/" rel="noopener">FreeSites</a></p></div>
+<div class="fm-foot-links"><b>Legal</b><a href="/affiliate-disclosure">FreeSites Affiliate Disclosure</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms</a></div>
+<div class="fm-foot-links"><b>More</b><a href="/free-investing-resources">FREE Investing Resources</a><a href="/free-dividend-income-calculator">FREE Dividend Income Calculator</a><a href="/free-resources">FREE Resources</a><a href="/cluetips">ClueTips</a><a href="/submit">Submit a FREE site</a><a href="mailto:admin@freesites.com">admin@freesites.com</a></div>
+</div>
+<p class="fm-foot-small">Educational only, not investment advice. Calculator results are illustrations based on your inputs, not predictions.</p>
+</div></footer>
+
+<script>
+// Monthly simulation. Exposed on window for testing.
+function dividendProjection(o){
+  var P0=100, shares=o.start/P0, price=P0;
+  var dpsAnnual=P0*o.yieldPct/100;           // dividend per share per year at start
+  var pm=Math.pow(1+o.priceGrowthPct/100,1/12);
+  var freq=o.freq||4, step=12/freq;
+  var putIn=o.start, rows=[], totalDivNet=0, totalCash=0;
+  for(var y=1;y<=o.years;y++){
+    var gross=0, net=0;
+    var dpsPay=dpsAnnual/freq;
+    for(var m=1;m<=12;m++){
+      price*=pm;
+      if(o.monthly>0){ shares+=o.monthly/price; putIn+=o.monthly; }
+      if(m%step===0){
+        var d=shares*dpsPay, n=d*(1-o.taxPct/100);
+        gross+=d; net+=n;
+        if(o.drip){ shares+=n/price; } else { totalCash+=n; }
+      }
+    }
+    dpsAnnual*=1+o.divGrowthPct/100;
+    totalDivNet+=net;
+    var value=shares*price + (o.drip?0:0);
+    rows.push({year:y, putIn:putIn, gross:gross, net:net, yoc: putIn>0? gross/putIn*100 : 0, value:value, cash: totalCash});
+  }
+  return {rows:rows, totalDivNet:totalDivNet, totalCash:totalCash};
+}
+window.dividendProjection=dividendProjection;
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var money=function(x){return '$'+Math.round(x).toLocaleString('en-US')};
+  function num(id,def){var v=parseFloat($(id).value); return isFinite(v)?v:def;}
+  function readInputs(){
+    var years=Math.round(num('years',20));
+    if(years<1||years>50) throw new Error('Years must be between 1 and 50.');
+    var pg=num('pg',0); if(pg<=-100) throw new Error('Share price growth must be above -100%.');
+    return {start:Math.max(0,num('start',0)), monthly:Math.max(0,num('monthly',0)), yieldPct:Math.max(0,num('yield',0)),
+      divGrowthPct:num('dg',0), priceGrowthPct:pg, years:years, taxPct:Math.min(100,Math.max(0,num('tax',0))),
+      drip:$('drip').checked, freq:parseInt($('freq').value,10)};
+  }
+  function drawChart(rows){
+    var W=600,H=240,pl=48,pr=56,pt=14,pb=28, n=rows.length;
+    var maxD=Math.max.apply(null,rows.map(function(r){return r.net}).concat([1]));
+    var maxV=Math.max.apply(null,rows.map(function(r){return r.value}).concat([1]));
+    var iw=W-pl-pr, ih=H-pt-pb, bw=iw/n*0.7;
+    var s='';
+    for(var g=0;g<=4;g++){var yy=pt+ih-ih*g/4; s+='<line x1="'+pl+'" y1="'+yy+'" x2="'+(W-pr)+'" y2="'+yy+'" stroke="#e2e8f0"/>';
+      s+='<text x="'+(pl-6)+'" y="'+(yy+4)+'" font-size="10" text-anchor="end" fill="#64748b">'+shortNum(maxD*g/4)+'</text>';
+      s+='<text x="'+(W-pr+6)+'" y="'+(yy+4)+'" font-size="10" fill="#64748b">'+shortNum(maxV*g/4)+'</text>';}
+    rows.forEach(function(r,i){var x=pl+iw*(i+0.5)/n, h=ih*r.net/maxD; s+='<rect x="'+(x-bw/2)+'" y="'+(pt+ih-h)+'" width="'+bw+'" height="'+h+'" fill="#1a6bbf" opacity="0.85"><title>Year '+r.year+': '+money(r.net)+'</title></rect>';});
+    var pts=rows.map(function(r,i){return (pl+iw*(i+0.5)/n)+','+(pt+ih-ih*r.value/maxV)}).join(' ');
+    s+='<polyline points="'+pts+'" fill="none" stroke="#f97316" stroke-width="3"/>';
+    var every=Math.ceil(n/10);
+    rows.forEach(function(r,i){ if(i%every===0||i===n-1){ s+='<text x="'+(pl+iw*(i+0.5)/n)+'" y="'+(H-8)+'" font-size="10" text-anchor="middle" fill="#64748b">'+r.year+'</text>'; }});
+    $('chart').innerHTML=s;
+  }
+  function shortNum(x){ if(x>=1e6) return '$'+(x/1e6).toFixed(1)+'M'; if(x>=1e3) return '$'+Math.round(x/1e3)+'k'; return '$'+Math.round(x); }
+  function calc(){
+    $('err').textContent='';
+    var o; try{ o=readInputs(); }catch(e){ $('err').textContent=e.message; return; }
+    var r=dividendProjection(o), rows=r.rows, last=rows[rows.length-1];
+    $('headlineLbl').textContent='Dividend income in year '+o.years+', after tax';
+    $('headline').textContent=money(last.net)+' / year';
+    $('kValue').textContent=money(last.value);
+    $('kDiv').textContent=money(r.totalDivNet);
+    $('kIn').textContent=money(last.putIn);
+    $('kYoc').textContent=last.yoc.toFixed(1)+'%';
+    $('kCash').textContent=o.drip?'$0 (reinvested)':money(r.totalCash);
+    $('kMonth').textContent=money(last.net/12);
+    drawChart(rows);
+    $('tbl').querySelector('tbody').innerHTML=rows.map(function(x){return '<tr><td>'+x.year+'</td><td>'+money(x.putIn)+'</td><td>'+money(x.gross)+'</td><td>'+money(x.net)+'</td><td>'+x.yoc.toFixed(2)+'%</td><td>'+money(x.value)+'</td></tr>'}).join('');
+    window.lastResult=r;
+  }
+  $('go').addEventListener('click',calc);
+  $('reset').addEventListener('click',function(){ $('calcForm').reset(); calc(); });
+  ['start','monthly','yield','dg','pg','years','tax','freq','drip'].forEach(function(id){ $(id).addEventListener('input',calc); $(id).addEventListener('change',calc); });
+  calc();
+})();
+</script>
+<script>
+/* Netlify Forms on this Next.js site records a POST only when it hits the static /__forms.html file
+   (same approach as the homepage). The form "free-investing-signup" must also be listed in public/__forms.html.
+   Without JavaScript, the form posts natively to /thanks.html. */
+(function(){
+  var forms=[].slice.call(document.querySelectorAll('form[name="free-investing-signup"]'));
+  if(!window.fetch) return;
+  forms.forEach(function(form){
+    form.addEventListener('submit', function(ev){
+      if(!form.checkValidity()) return;
+      ev.preventDefault();
+      var body=new URLSearchParams(new FormData(form)).toString();
+      fetch('/__forms.html',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body})
+        .then(function(res){ if(!res.ok) throw new Error('form'); window.location.href='/thanks.html?src=free-investing'; })
+        .catch(function(){ form.submit(); });
+    });
+  });
+})();
+</script>
+<script src="https://widgets.leadconnectorhq.com/loader.js" id="ghl-a2p-chat-widget" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6abe96d970d7ac2dd03ef342" defer></script>
+<script src="https://pay.freesites.com/js/external-tracking.js" id="hl-external-tracking" data-tracking-id="tk_d6afa53a20de4fc499b2942ebbcf272a" defer></script>
+</body></html>

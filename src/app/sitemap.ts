@@ -10,6 +10,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: BASE_URL, lastModified: SITEMAP_UPDATED, changeFrequency: "weekly", priority: 1 },
     { url: `${BASE_URL}/submit`, lastModified: SITEMAP_UPDATED, changeFrequency: "weekly", priority: 0.9 },
     { url: `${BASE_URL}/free-resources`, lastModified: SITEMAP_UPDATED, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${BASE_URL}/free-investing-resources`, lastModified: SITEMAP_UPDATED, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${BASE_URL}/free-dividend-income-calculator`, lastModified: SITEMAP_UPDATED, changeFrequency: "weekly", priority: 0.8 },
     { url: `${BASE_URL}/trades`, lastModified: SITEMAP_UPDATED, changeFrequency: "weekly", priority: 0.8 },
     { url: `${BASE_URL}/cluetips`, lastModified: SITEMAP_UPDATED, changeFrequency: "weekly", priority: 0.8 },
     { url: `${BASE_URL}/contractors`, lastModified: SITEMAP_UPDATED, changeFrequency: "weekly", priority: 0.8 },
