@@ -7,6 +7,8 @@ const nextConfig: NextConfig = {
     "/thanks": ["./public/thanks.html"],
     "/cluetips": ["./public/cluetips.html"],
     "/free-resources": ["./public/free-resources.html"],
+    "/free-investing-resources": ["./public/free-investing-resources.html"],
+    "/free-dividend-income-calculator": ["./public/free-dividend-income-calculator.html"],
   },
 };
 
