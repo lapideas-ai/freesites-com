@@ -31,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/start-a-photography-business`, lastModified: SITEMAP_UPDATED, changeFrequency: "weekly", priority: 0.8 },
     { url: `${BASE_URL}/start-a-professional-organizing-business`, lastModified: SITEMAP_UPDATED, changeFrequency: "weekly", priority: 0.8 },
     { url: `${BASE_URL}/start-a-gift-basket-business`, lastModified: SITEMAP_UPDATED, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${BASE_URL}/start-an-ai-publishing-business`, lastModified: SITEMAP_UPDATED, changeFrequency: "weekly", priority: 0.8 },
     { url: `${BASE_URL}/trades`, lastModified: SITEMAP_UPDATED, changeFrequency: "weekly", priority: 0.8 },
     { url: `${BASE_URL}/cluetips`, lastModified: SITEMAP_UPDATED, changeFrequency: "weekly", priority: 0.8 },
     { url: `${BASE_URL}/contractors`, lastModified: SITEMAP_UPDATED, changeFrequency: "weekly", priority: 0.8 },
