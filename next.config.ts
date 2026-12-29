@@ -28,6 +28,7 @@ const nextConfig: NextConfig = {
     "/start-a-photography-business": ["./public/start-a-photography-business.html"],
     "/start-a-professional-organizing-business": ["./public/start-a-professional-organizing-business.html"],
     "/start-a-gift-basket-business": ["./public/start-a-gift-basket-business.html"],
+    "/start-an-ai-publishing-business": ["./public/start-an-ai-publishing-business.html"],
   },
 };
 
