@@ -70,6 +70,18 @@
   force = true
 
 [[redirects]]
+  from = "/free-guide"
+  to = "/free-guide.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/free-guide/"
+  to = "/free-guide.html"
+  status = 200
+  force = true
+
+[[redirects]]
   from = "/free-investing-resources"
   to = "/free-investing-resources.html"
   status = 200
