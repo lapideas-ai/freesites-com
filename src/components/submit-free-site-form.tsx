@@ -28,7 +28,7 @@ export function SubmitFreeSiteForm() {
     const freeAbout = String(data.get("free-about") || "").trim();
     const email = String(data.get("email") || "").trim();
 
-    if (!siteUrl || !freeAbout) {
+    if (!siteUrl || !freeAbout || !email) {
       setStatus("fallback");
       return;
     }
@@ -88,7 +88,7 @@ export function SubmitFreeSiteForm() {
       <div className="submit-status" role="status">
         <h2>Thanks. Your FREE site is in for review.</h2>
         <p>
-          FreeSites will look at the site and what is FREE about it. If you left an email, we will use it only to follow up on this submission.
+          FreeSites will look at the site and what is FREE about it. We will use your email only to follow up on this submission.
         </p>
       </div>
     );
@@ -100,7 +100,6 @@ export function SubmitFreeSiteForm() {
       name="submit-free-site"
       method="POST"
       onSubmit={onSubmit}
-      noValidate
     >
       <input type="hidden" name="form-name" value="submit-free-site" />
       <p className="honeypot" aria-hidden="true">
@@ -136,7 +135,7 @@ export function SubmitFreeSiteForm() {
 
       <div className="field">
         <label htmlFor="email">
-          Email <span className="opt">(optional)</span>
+          Your email (so we can tell you when your site is listed)
         </label>
         <input
           id="email"
@@ -144,12 +143,13 @@ export function SubmitFreeSiteForm() {
           type="email"
           inputMode="email"
           autoComplete="email"
+          required
           placeholder="you@example.com"
         />
       </div>
 
       <p className="consent-line">
-        If you share an email, it is used only to follow up on this submission.
+        Your email is used only to follow up on this submission.
       </p>
 
       <button className="btn btn-block" type="submit" disabled={status === "sending"}>
