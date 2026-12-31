@@ -107,7 +107,7 @@ export const SUBMIT_FAQS = [
   {
     question: "What do I need to submit?",
     answer:
-      "Send the site URL and a short note about what is FREE about it. Email is optional and is used only to follow up on this submission.",
+      "Send the site URL, a short note about what is FREE about it, and your email. Your email is used only to follow up on this submission.",
   },
   {
     question: "Does FreeSites charge to review a submitted site?",

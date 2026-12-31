@@ -17,7 +17,7 @@ import "./submit.css";
 export const metadata: Metadata = {
   title: "Submit a FREE site",
   description:
-    "Submit a FREE site to FreeSites so it can be reviewed and added. Send the site URL, what is FREE about it, and an optional email.",
+    "Submit a FREE site to FreeSites so it can be reviewed and added. Send the site URL, what is FREE about it, and an email.",
   alternates: { canonical: `${SITE_URL}/submit` },
   openGraph: {
     title: "Submit a FREE site | FreeSites",
@@ -46,7 +46,7 @@ export default function SubmitPage() {
             url: `${SITE_URL}/submit`,
             name: "Submit a FREE site",
             description:
-              "Submit a FREE site to FreeSites so it can be reviewed and added. Send the site URL, what is FREE about it, and an optional email.",
+              "Submit a FREE site to FreeSites so it can be reviewed and added. Send the site URL, what is FREE about it, and an email.",
             isPartOf: { "@id": `${SITE_URL}/#website` },
           },
         ])}
@@ -68,7 +68,7 @@ export default function SubmitPage() {
       <main className="submit-main" id="main">
         <h1>Submit a FREE site</h1>
         <p className="submit-lead">
-          Submit a FREE site to FreeSites so it can be reviewed and added to the hub. Share the site URL and what is FREE about it. Email is optional. FreeSites is a FREE website builder and hub for people starting a Main Street business.
+          Submit a FREE site to FreeSites so it can be reviewed and added to the hub. Share the site URL, what is FREE about it, and your email. FreeSites is a FREE website builder and hub for people starting a Main Street business.
         </p>
         <SubmitFreeSiteForm />
 
